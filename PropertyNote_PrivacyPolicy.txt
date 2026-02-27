@@ -1,0 +1,104 @@
+Privacy Policy
+
+Effective Date: 01/01/2026
+App Name: ProperyNote
+Company: SwiftMode
+Contact Email: trex1280@icloud.com
+
+⸻
+
+1. Introduction
+
+SwiftMode respects your privacy. This Privacy Policy explains how ProperyNote (“the App”) handles your information.
+
+ProperyNote is designed to allow users to manage property-related information and securely sync their data across their own Apple devices using iCloud.
+
+⸻
+
+2. Information We Collect
+
+ProperyNote does not collect personal information for advertising or marketing purposes.
+
+A. User-Entered Data
+
+The App stores information you manually enter, which may include:
+	•	Property details
+	•	Tenant information
+	•	Payment records
+	•	Notes and related data
+
+This data is stored locally on your device and synced securely via Apple iCloud.
+
+B. iCloud Data Storage
+
+If iCloud sync is enabled on your device:
+	•	Your data is stored in your personal iCloud account
+	•	Data is encrypted and managed by Apple
+	•	SwiftMode does not have access to your iCloud account or stored content
+
+iCloud data handling is governed by Apple’s privacy policies and security standards.
+
+⸻
+
+3. Subscription Information
+
+ProperyNote offers subscription-based features.
+	•	Subscription purchases are processed by Apple through the App Store
+	•	We do not collect or store your payment information
+	•	Apple manages billing, renewals, and payment processing
+
+Subscription details are subject to Apple’s Terms and Privacy Policy.
+
+⸻
+
+4. Data Sharing
+
+SwiftMode:
+	•	Does not sell user data
+	•	Does not share user data with third parties
+	•	Does not use advertising SDKs
+	•	Does not use third-party analytics or tracking tools
+
+All app data remains on your device and within your iCloud account.
+
+⸻
+
+5. Data Security
+
+Your data is:
+	•	Stored locally on your device
+	•	Synced securely through Apple’s iCloud infrastructure
+	•	Protected by Apple’s encryption and security systems
+
+While we rely on Apple’s secure infrastructure, no system can guarantee absolute security.
+
+⸻
+
+6. Data Retention
+
+Your data remains:
+	•	On your device
+	•	In your personal iCloud account
+
+You may delete your data at any time by removing it within the app or deleting the app and associated iCloud data.
+
+⸻
+
+7. Children’s Privacy
+
+ProperyNote is not directed toward children under the age of 13. We do not knowingly collect personal information from children.
+
+⸻
+
+8. Changes to This Policy
+
+SwiftMode may update this Privacy Policy from time to time. Updates will be reflected by a revised effective date.
+
+⸻
+
+9. Contact
+
+If you have questions about this Privacy Policy, please contact:
+
+SwiftMode
+trex1280@icloud.com
